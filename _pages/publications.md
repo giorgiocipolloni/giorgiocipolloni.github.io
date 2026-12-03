@@ -156,7 +156,7 @@ Accepted to  Ann. inst. Henri Poincare (B) Probab. Stat. (2025).
 Preprint: [arXiv:2309.05488](https://arxiv.org/pdf/2309.05488.pdf).
 
 30. **Universality of extremal eigenvalues of large random matrices**.   
-with László Erdős, Yuanyuan Xu.
+with László Erdős, Yuanyuan Xu.  
 Accepted to Courant J. Pure Appl. Math. (CPAM) (2026).  
 Preprint: [arXiv:2312.08325](https://arxiv.org/pdf/2312.08325.pdf).  
 
@@ -206,7 +206,7 @@ Probab. Theory Relat. Fields (2025).
 arXiv version: [arXiv:2503.06549](https://arxiv.org/pdf/2503.06549).
 
 41. **Law of fractional logarithm for random matrices**.       
-with Zhigang Bao, László Erdős, Joscha Henheik, and Oleksii Kolupaiev.
+with Zhigang Bao, László Erdős, Joscha Henheik, and Oleksii Kolupaiev.  
 Accepted to Ann. Probab. (2026).         
 Preprint: [arXiv:2503.18922](https://arxiv.org/pdf/2503.18922).  
 

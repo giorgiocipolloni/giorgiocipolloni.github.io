@@ -249,4 +249,7 @@ Preprint:[arXiv:2608.03771](https://arxiv.org/pdf/2608.03771).
 Oberwolfach Rep. 16 (2019), no. 4, pp. 3480–3481.  
 
 2. **Fluctuations in the Spectrum of non-Hermitian i.i.d. Matrices**.  
-J. Math. Phys. 63, 053503 (2022).  
+J. Math. Phys. 63, 053503 (2022).
+
+3. **Gaussian Multiplicative Chaos from non-Hermitian Random Matrices**.     
+Oberwolfach Rep. 23 (2026), no. 2, pp. 1495–1497.

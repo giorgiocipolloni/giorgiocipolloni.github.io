@@ -160,88 +160,100 @@ with László Erdős, Yuanyuan Xu.
 Accepted to Courant J. Pure Appl. Math. (CPAM) (2026).  
 Preprint: [arXiv:2312.08325](https://arxiv.org/pdf/2312.08325.pdf).  
 
-32. **Out-of-time-ordered correlators for Wigner matrices**.  
+31. **Out-of-time-ordered correlators for Wigner matrices**.  
 with László Erdős, Joscha Henheik.    
 Adv. Theor. Math. Phys., Vol. 28, 2025-2083 (2024).   
 arXiv version: [arXiv:2402.17609](https://arxiv.org/pdf/2402.17609.pdf).
 
-33. **On the spectral edge of non-Hermitian random matrices**.  
+32. **On the spectral edge of non-Hermitian random matrices**.  
 with Andrew Campbell, László Erdős, Hong Chang Ji.     
 Ann. Probab., Vol. 53, No. 6, 2256-2083 (2025).  
 arXiv version: [arXiv:2404.17512](https://arxiv.org/pdf/2404.17512).  
 
-34. **Maximum of the Characteristic Polynomial of I.I.D. Matrices**.  
+33. **Maximum of the Characteristic Polynomial of I.I.D. Matrices**.  
 with Benjamin Landon.  
 Comm. Pure Appl. Math. (2025).   
 arXiv version: [arXiv:2405.05045](https://arxiv.org/pdf/2405.05045).
 
-35. **Matrix Concentration Inequalities and Free Probability II. Two--sided Bounds and Applications**.    
+34. **Matrix Concentration Inequalities and Free Probability II. Two--sided Bounds and Applications**.    
 with Afonso S. Bandeira, Dominik Schröder, and Ramon Van Handel.  
 Accepted to Comm. Amer. Math. Soc. (2026).  
 Preprint: [arXiv:2406.11453](https://arxiv.org/pdf/2406.11453).
 
-36. **Fluctuations for non--Hermitian dynamics**.  
+35. **Fluctuations for non--Hermitian dynamics**.  
 with Paul Bourgade, and Jiaoyang Huang.  
 Accepted to Camb. J. Math. (2026).      
 Preprint: [arXiv:2409.02902](https://arxiv.org/pdf/2409.02902).
 
-37. **Non--Hermitian spectral universality at critical points**.  
+36. **Non--Hermitian spectral universality at critical points**.  
 with László Erdős, and Hong Chang Ji.    
 Probab. Theory Relat. Fields (2025).    
 arXiv version: [arXiv:2409.17030](https://arxiv.org/pdf/2409.17030).
 
-38. **Eigenvector decorrelation for random matrices**.   
+37. **Eigenvector decorrelation for random matrices**.   
 with László Erdős, Joscha Henheik, and Oleksii Kolupaiev.   
 Accepted to Ann. Appl. Probab. (2026).      
 Preprint: [arXiv:2410.10718](https://arxiv.org/pdf/2410.10718).
 
-39. **Optimal decay of eigenvector overlap for non-Hermitian random matrices**.    
+38. **Optimal decay of eigenvector overlap for non-Hermitian random matrices**.    
 with László Erdős, Yuanyuan Xu.   
 J. Func. Anal., Vol. 290, Iss. 1 (2026).   
 arXiv version: [arXiv:2411.16572](https://arxiv.org/pdf/2411.16572).  
 
-40. **Decorrelation transition in the Wigner minor process**.       
+39. **Decorrelation transition in the Wigner minor process**.       
 with Zhigang Bao, László Erdős, Joscha Henheik, and Oleksii Kolupaiev.  
 Probab. Theory Relat. Fields (2025).      
 arXiv version: [arXiv:2503.06549](https://arxiv.org/pdf/2503.06549).
 
-41. **Law of fractional logarithm for random matrices**.       
+40. **Law of fractional logarithm for random matrices**.       
 with Zhigang Bao, László Erdős, Joscha Henheik, and Oleksii Kolupaiev.  
 Accepted to Ann. Probab. (2026).         
 Preprint: [arXiv:2503.18922](https://arxiv.org/pdf/2503.18922).  
 
-42. **Optimal Delocalization for Non–Hermitian Eigenvectors**.     
+41. **Optimal Delocalization for Non–Hermitian Eigenvectors**.     
 with Benjamin Landon.  
 Accepted to Forum of Mathematics, Sigma (2026).         
 Preprint: [arXiv:2509.15189](https://arxiv.org/pdf/2509.15189).      
 
-43. **Numerical Radius of Non-Hermitian Random Matrices**.         
+42. **Numerical Radius of Non-Hermitian Random Matrices**.         
 with Zhigang Bao (2025).       
 Preprint: [arXiv:2510.02667](https://arxiv.org/pdf/2510.02667).
 
-44. **The eigenvalues of i.i.d. matrices are hyperuniform**.  
+43. **The eigenvalues of i.i.d. matrices are hyperuniform**.  
 with László Erdős, Oleksii Kolupaiev (2026).  
 Preprint:[arXiv:2602.17628](https://arxiv.org/pdf/2602.17628).
 
-45. **The non-Hermitian minor process**.      
+44. **The non-Hermitian minor process**.      
 with László Erdős, Oleksii Kolupaiev (2026).      
 Preprint:[arXiv:2605.21265](https://arxiv.org/pdf/2605.21265).     
 
-46. **Sobolev convergence of log-determinants for smooth Wigner matrices**.      
+45. **Sobolev convergence of log-determinants for smooth Wigner matrices**.      
 with Patrick Lopatto (2026).       
 Preprint: [arXiv:2605.27222](https://arxiv.org/pdf/2605.27222).      
 
-47. **Gaussian Multiplicative Chaos for i.i.d. matrices**.      
+46. **Gaussian Multiplicative Chaos for i.i.d. matrices**.      
 with Benjamin Landon (2026).      
 Preprint: [arXiv:2605.29962](https://arxiv.org/pdf/2605.29962).
 
-48. **On a Rosenzweig-Porter-type Model**.                
+47. **On a Rosenzweig-Porter-type Model**.                
 with László Erdős, Joscha Henheik (2026).           
 Preprint:[arXiv:2607.02446](https://arxiv.org/pdf/2607.02446).
 
-49. **Local law and delocalization for the Sachdev–Ye–Kitaev model**.                   
+48. **Local law and delocalization for the Sachdev–Ye–Kitaev model**.                   
 with Lucas Benigni (2026).             
-Preprint:[arXiv:2608.03771](https://arxiv.org/pdf/2608.03771).       
+Preprint:[arXiv:2608.03771](https://arxiv.org/pdf/2608.03771).
+
+49. **Sharp threshold for the emergence of absolutely continuous spectrum in Galton-Watson trees**.
+with Eleonora Bordiga, Michele Salvi (2026).
+Preprint:[arXiv:2612.26946](https://arxiv.org/pdf/2612.26946).
+
+50. **Bulk universality for Erdős-Rényi graphs with diverging mean degree**.
+with Paul Bourgade, Joscha Henheik, Jiaoyang Huang, Antti Knowles (2026).
+Preprint:[arXiv:2612.28928](https://arxiv.org/pdf/2612.28928).
+
+51. **Perimeter law for eigenvalues of complex i.i.d. matrices**.
+with László Erdős, Oleksii Kolupaiev (2026).
+Preprint:[arXiv:2612.28928](https://arxiv.org/pdf/2612.33225).  
 
 ## **Proceedings**
 

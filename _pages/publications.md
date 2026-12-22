@@ -243,17 +243,17 @@ Preprint:[arXiv:2607.02446](https://arxiv.org/pdf/2607.02446).
 with Lucas Benigni (2026).             
 Preprint:[arXiv:2608.03771](https://arxiv.org/pdf/2608.03771).
 
-49. **Sharp threshold for the emergence of absolutely continuous spectrum in Galton-Watson trees**.
-with Eleonora Bordiga, Michele Salvi (2026).
-Preprint:[arXiv:2612.26946](https://arxiv.org/pdf/2612.26946).
+49. **Sharp threshold for the emergence of absolutely continuous spectrum in Galton-Watson trees**.  
+with Eleonora Bordiga, Michele Salvi (2026).  
+Preprint:[arXiv:2612.26946](https://arxiv.org/pdf/2612.26946).   
 
-50. **Bulk universality for Erdős-Rényi graphs with diverging mean degree**.
-with Paul Bourgade, Joscha Henheik, Jiaoyang Huang, Antti Knowles (2026).
-Preprint:[arXiv:2612.28928](https://arxiv.org/pdf/2612.28928).
+50. **Bulk universality for Erdős-Rényi graphs with diverging mean degree**.    
+with Paul Bourgade, Joscha Henheik, Jiaoyang Huang, Antti Knowles (2026).   
+Preprint:[arXiv:2612.28928](https://arxiv.org/pdf/2612.28928).   
 
 51. **Perimeter law for eigenvalues of complex i.i.d. matrices**.
 with László Erdős, Oleksii Kolupaiev (2026).
-Preprint:[arXiv:2612.28928](https://arxiv.org/pdf/2612.33225).  
+Preprint:[arXiv:2612.33225](https://arxiv.org/pdf/2612.33225).  
 
 ## **Proceedings**
 
